@@ -23,7 +23,7 @@ namespace CreateFiles
                 string safeFileName = string.Concat(
     line.Select(c => Path.GetInvalidFileNameChars().Contains(c) ? '_' : c)
 );
-                safeFileName = string.Format("csharp-spec-p1/csharp-spec-p1-{0}.{1}", safeFileName, ".md");
+                safeFileName = string.Format("csharp-spec-p1/csharp-spec-p1-{0}.{1}", safeFileName, "md");
 
                 File.WriteAllText(safeFileName, 
                     string.Format(readedLinesFileContent,
