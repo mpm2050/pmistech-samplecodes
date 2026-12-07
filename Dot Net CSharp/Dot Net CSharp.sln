@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37906.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleDelegate", "Delegates\SimpleDelegate\SimpleDelegate.csproj", "{C67A6A77-C944-134E-301D-1CF0FEC55342}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MulticastingDelegate", "Delegates\Multicasting\MulticastingDelegate\MulticastingDelegate.csproj", "{942D46EE-C218-432D-BC50-A334017E873A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{C67A6A77-C944-134E-301D-1CF0FEC55342}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C67A6A77-C944-134E-301D-1CF0FEC55342}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C67A6A77-C944-134E-301D-1CF0FEC55342}.Release|Any CPU.Build.0 = Release|Any CPU
+		{942D46EE-C218-432D-BC50-A334017E873A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{942D46EE-C218-432D-BC50-A334017E873A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{942D46EE-C218-432D-BC50-A334017E873A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{942D46EE-C218-432D-BC50-A334017E873A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
