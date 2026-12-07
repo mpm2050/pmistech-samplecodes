@@ -1,0 +1,14 @@
+﻿---
+url: "csharp-spec-p1-{0}"
+title: "CSharp Specification"
+subtitle: "{1}"
+date: "{2}"
+description: ""
+chapters:
+  - "CSharp Specification"
+categories:
+  - "Dot Net"
+tags:
+  - "reference"
+  - "value"
+---
