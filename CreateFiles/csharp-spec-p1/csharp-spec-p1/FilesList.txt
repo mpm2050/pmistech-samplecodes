@@ -1,0 +1,583 @@
+﻿01-000000 Introduction
+01-010000 Hello world
+01-020000 Program structure
+01-030000 Types and variables
+01-040000 Expressions
+01-050000 Statements
+01-060000 Classes and objects
+01-060100 Members
+01-060200 Accessibility
+01-060300 Type parameters
+01-060400 Base classes
+01-060500 Fields
+01-060600 Methods
+01-060601 Parameters
+01-060602 Method body and local variables
+01-060603 Static and instance methods
+01-060604 Virtual override and abstract methods
+01-060605 Method overloading
+01-060700 Other function members
+01-060701 Constructors
+01-060702 Properties
+01-060703 Indexers
+01-060704 Events
+01-060705 Operators
+01-060706 Destructors
+01-070000 Structs
+01-080000 Arrays
+01-090000 Interfaces
+01-100000 Enums
+01-110000 Delegates
+01-120000 Attributes
+02-000000 Lexical structure
+02-010000 Programs
+02-020000 Grammars
+02-020100 Grammar notation
+02-020200 Lexical grammar
+02-020300 Syntactic grammar
+02-030000 Lexical analysis
+02-030100 Line terminators
+02-030200 Comments
+02-030300 White space
+02-040000 Tokens
+02-040100 Unicode character escape sequences
+02-040200 Identifiers
+02-040300 Keywords
+02-040400 Literals
+02-040401 Boolean literals
+02-040402 Integer literals
+02-040403 Real literals
+02-040404 Character literals
+02-040405 String literals
+02-040406 The null literal
+02-040500 Operators and punctuators
+02-050000 Pre-processing directives
+02-050100 Conditional compilation symbols
+02-050200 Pre-processing expressions
+02-050300 Declaration directives
+02-050400 Conditional compilation directives
+02-050500 Diagnostic directives
+02-050600 Region directives
+02-050700 Line directives
+02-050800 Pragma directives
+02-050801 Pragma warning
+03-000000 Basic concepts
+03-010000 Application Startup
+03-020000 Application termination
+03-030000 Declarations
+03-040000 Members
+03-040100 Namespace members
+03-040200 Struct members
+03-040300 Enumeration members
+03-040400 Class members
+03-040500 Interface members
+03-040600 Array members
+03-040700 Delegate members
+03-050000 Member access
+03-050100 Declared accessibility
+03-050200 Accessibility domains
+03-050300 Protected access for instance members
+03-050400 Accessibility constraints
+03-060000 Signatures and overloading
+03-070000 Scopes
+03-070100 Name hiding
+03-070101 Hiding through nesting
+03-070102 Hiding through inheritance
+03-080000 Namespace and type names
+03-080100 Fully qualified names
+03-090000 Automatic memory management
+03-100000 Execution order
+04-000000 Types
+04-010000 Value types
+04-010100 The SystemValueType type
+04-010200 Default constructors
+04-010300 Struct types
+04-010400 Simple types
+04-010500 Integral types
+04-010600 Floating point types
+04-010700 The decimal type
+04-010800 The bool type
+04-010900 Enumeration types
+04-011000 Nullable types
+04-020000 Reference types
+04-020100 Class types
+04-020200 The object type
+04-020300 The string type
+04-020400 Interface types
+04-020500 Array types
+04-020600 Delegate types
+04-030000 Boxing and unboxing
+04-030100 Boxing conversions
+04-030200 Unboxing conversions
+04-040000 Constructed types
+04-040100 Type arguments
+04-040200 Open and closed types
+04-040300 Bound and unbound types
+04-040400 Satisfying constraints
+04-050000 Type parameters
+04-060000 Expression tree types
+05-000000 Variables
+05-010000 Variable categories
+05-010100 Static variables
+05-010200 Instance variables
+05-010201 Instance variables in classes
+05-010202 Instance variables in structs
+05-010300 Array elements
+05-010400 Value parameters
+05-010500 Reference parameters
+05-010600 Output parameters
+05-010700 Local variables
+05-020000 Default values
+05-030000 Definite assignment
+05-030100 Initially assigned variables
+05-030200 Initially unassigned variables
+05-030300 Precise rules for determining definite assignment
+05-030301 General rules for statements
+05-030302 Block statements checked and unchecked statements
+05-030303 Expression statements
+05-030304 Declaration statements
+05-030305 If statements
+05-030306 Switch statements
+05-030307 While statements
+05-030308 Do statements
+05-030309 For statements
+05-030310 Break continue and goto statements
+05-030311 Throw statements
+05-030312 Return statements
+05-030313 Try-catch statements
+05-030314 Try-finally statements
+05-030315 Try-catch-finally statements
+05-030316 Foreach statements
+05-030317 Using statements
+05-030318 Lock statements
+05-030319 Yield statements
+05-030320 General rules for simple expressions
+05-030321 General rules for expressions with embedded expressions
+05-030322 Invocation expressions and object creation expressions
+05-030323 Simple assignment expressions
+05-030324 && expressions
+05-030325 || expressions
+05-030326 ! expressions
+05-030327 ?? expressions
+05-030328 ?: expressions
+05-030329 Anonymous functions
+05-040000 Variable references
+05-050000 Atomicity of variable references
+06-000000 Conversions
+06-010000 Implicit conversions
+06-010100 Identity conversion
+06-010200 Implicit numeric conversions
+06-010300 Implicit enumeration conversions
+06-010400 Implicit nullable conversions
+06-010500 Null literal conversions
+06-010600 Implicit reference conversions
+06-010700 Boxing conversions
+06-010800 Implicit constant expression conversions
+06-010900 Implicit conversions involving type parameters
+06-011000 User-defined implicit conversions
+06-011100 Anonymous function conversions and method group conversions
+06-020000 Explicit conversions
+06-020100 Explicit numeric conversions
+06-020200 Explicit enumeration conversions
+06-020300 Explicit nullable conversions
+06-020400 Explicit reference conversions
+06-020500 Unboxing conversions
+06-020600 Explicit conversions involving type parameters
+06-020700 User-defined explicit conversions
+06-030000 Standard conversions
+06-030100 Standard implicit conversions
+06-030200 Standard explicit conversions
+06-040000 User-defined conversions
+06-040100 Permitted user-defined conversions
+06-040200 Lifted conversion operators
+06-040300 Evaluation of user-defined conversions
+06-040400 User-defined implicit conversions
+06-040500 User-defined explicit conversions
+06-050000 Anonymous function conversions
+06-050100 Evaluation of anonymous function conversions to delegate types
+06-050200 Evaluation of anonymous function conversions to expression tree types
+06-050300 Implementation example
+06-060000 Method group conversions
+07-000000 Expressions
+07-010000 Expression classifications
+07-010100 Values of expressions
+07-020000 Operators
+07-020100 Operator precedence and associativity
+07-020200 Operator overloading
+07-020300 Unary operator overload resolution
+07-020400 Binary operator overload resolution
+07-020500 Candidate user-defined operators
+07-020600 Numeric promotions
+07-020601 Unary numeric promotions
+07-020602 Binary numeric promotions
+07-020700 Lifted operators
+07-030000 Member lookup
+07-030100 Base types
+07-040000 Function members
+07-040100 Argument lists
+07-040200 Type inference
+07-040201 The first phase
+07-040202 The second phase
+07-040203 Input types
+07-040204 Output types
+07-040205 Dependence
+07-040206 Output type inferences
+07-040207 Explicit parameter type inferences
+07-040208 Exact inferences
+07-040209 Lower-bound inferences
+07-040210 Fixing
+07-040211 Inferred return type
+07-040212 Type inference for conversion of method groups
+07-040213 Finding the best common type of a set of expressions
+07-040300 Overload resolution
+07-040301 Applicable function member
+07-040302 Better function member
+07-040303 Better conversion from expression
+07-040304 Better conversion from type
+07-040305 Overloading in generic classes
+07-040400 Function member invocation
+07-040401 Invocations on boxed instances
+07-050000 Primary expressions
+07-050100 Literals
+07-050200 Simple names
+07-050201 Invariant meaning in blocks
+07-050300 Parenthesized expressions
+07-050400 Member access
+07-050401 Identical simple names and type names
+07-050402 Grammar ambiguities
+07-050500 Invocation expressions
+07-050501 Method invocations
+07-050502 Extension method invocations
+07-050503 Delegate invocations
+07-050600 Element access
+07-050601 Array access
+07-050602 Indexer access
+07-050700 This access
+07-050800 Base access
+07-050900 Postfix increment and decrement operators
+07-051000 The new operator
+07-051001 Object creation expressions
+07-051002 Object initializers
+07-051003 Collection initializers
+07-051004 Array creation expressions
+07-051005 Delegate creation expressions
+07-051006 Anonymous object creation expressions
+07-051100 The typeof operator
+07-051200 The checked and unchecked operators
+07-051300 Default value expressions
+07-051400 Anonymous method expressions
+07-060000 Unary operators
+07-060100 Unary plus operator
+07-060200 Unary minus operator
+07-060300 Logical negation operator
+07-060400 Bitwise complement operator
+07-060500 Prefix increment and decrement operators
+07-060600 Cast expressions
+07-070000 Arithmetic operators
+07-070100 Multiplication operator
+07-070200 Division operator
+07-070300 Remainder operator
+07-070400 Addition operator
+07-070500 Subtraction operator
+07-080000 Shift operators
+07-090000 Relational and type-testing operators
+07-090100 Integer comparison operators
+07-090200 Floating-point comparison operators
+07-090300 Decimal comparison operators
+07-090400 Boolean equality operators
+07-090500 Enumeration comparison operators
+07-090600 Reference type equality operators
+07-090700 String equality operators
+07-090800 Delegate equality operators
+07-090900 Equality operators and null
+07-091000 The is operator
+07-091100 The as operator
+07-100000 Logical operators
+07-100100 Integer logical operators
+07-100200 Enumeration logical operators
+07-100300 Boolean logical operators
+07-100400 Nullable boolean logical operators
+07-110000 Conditional logical operators
+07-110100 Boolean conditional logical operators
+07-110200 User-defined conditional logical operators
+07-120000 The null coalescing operator
+07-130000 Conditional operator
+07-140000 Anonymous function expressions
+07-140100 Anonymous function signatures
+07-140200 Anonymous function bodies
+07-140300 Overload resolution
+07-140400 Outer variables
+07-140401 Captured outer variables
+07-140402 Instantiation of local variables
+07-140500 Evaluation of anonymous function expressions
+07-150000 Query expressions
+07-150100 Ambiguities in query expressions
+07-150200 Query expression translation
+07-150201 Select and groupby clauses with continuations
+07-150202 Explicit range variable types
+07-150203 Degenerate query expressions
+07-150204 From let where join and orderby clauses
+07-150205 Select clauses
+07-150206 Groupby clauses
+07-150207 Transparent identifiers
+07-150300 The query expression pattern
+07-160000 Assignment operators
+07-160100 Simple assignment
+07-160200 Compound assignment
+07-160300 Event assignment
+07-170000 Expression
+07-180000 Constant expressions
+07-190000 Boolean expressions
+08-000000 Statements
+08-010000 End points and reachability
+08-020000 Blocks
+08-020100 Statement lists
+08-030000 The empty statement
+08-040000 Labeled statements
+08-050000 Declaration statements
+08-050100 Local variable declarations
+08-050200 Local constant declarations
+08-060000 Expression statements
+08-070000 Selection statements
+08-070100 The if statement
+08-070200 The switch statement
+08-080000 Iteration statements
+08-080100 The while statement
+08-080200 The do statement
+08-080300 The for statement
+08-080400 The foreach statement
+08-090000 Jump statements
+08-090100 The break statement
+08-090200 The continue statement
+08-090300 The goto statement
+08-090400 The return statement
+08-090500 The throw statement
+08-100000 The try statement
+08-110000 The checked and unchecked statements
+08-120000 The lock statement
+08-130000 The using statement
+08-140000 The yield statement
+09-000000 Namespaces
+09-010000 Compilation units
+09-020000 Namespace declarations
+09-030000 Extern aliases
+09-040000 Using directives
+09-040100 Using alias directives
+09-040200 Using namespace directives
+09-050000 Namespace members
+09-060000 Type declarations
+09-070000 Namespace alias qualifiers
+09-070100 Uniqueness of aliases
+10-000000 Classes
+10-010000 Class declarations
+10-010100 Class modifiers
+10-010101 Abstract classes
+10-010102 Sealed classes
+10-010103 Static classes
+10-010200 Partial modifier
+10-010300 Type parameters
+10-010400 Class base specification
+10-010401 Base classes
+10-010402 Interface implementations
+10-010500 Type parameter constraints
+10-010600 Class body
+10-020000 Partial types
+10-020100 Attributes
+10-020200 Modifiers
+10-020300 Type parameters and constraints
+10-020400 Base class
+10-020500 Base interfaces
+10-020600 Members
+10-020700 Partial methods
+10-020800 Name binding
+10-030000 Class members
+10-030100 The instance type
+10-030200 Members of constructed types
+10-030300 Inheritance
+10-030400 The new modifier
+10-030500 Access modifiers
+10-030600 Constituent types
+10-030700 Static and instance members
+10-030800 Nested types
+10-030801 Fully qualified name
+10-030802 Declared accessibility
+10-030803 Hiding
+10-030804 this access
+10-030805 Access to private and protected members of the containing type
+10-030806 Nested types in generic classes
+10-030900 Reserved member names
+10-030901 Member names reserved for properties
+10-030902 Member names reserved for events
+10-030903 Member names reserved for indexers
+10-030904 Member names reserved for destructors
+10-040000 Constants
+10-050000 Fields
+10-050100 Static and instance fields
+10-050200 Readonly fields
+10-050201 Using static readonly fields for constants
+10-050202 Versioning of constants and static readonly fields
+10-050300 Volatile fields
+10-050400 Field initialization
+10-050500 Variable initializers
+10-050501 Static field initialization
+10-050502 Instance field initialization
+10-060000 Methods
+10-060100 Method parameters
+10-060101 Value parameters
+10-060102 Reference parameters
+10-060103 Output parameters
+10-060104 Parameter arrays
+10-060200 Static and instance methods
+10-060300 Virtual methods
+10-060400 Override methods
+10-060500 Sealed methods
+10-060600 Abstract methods
+10-060700 External methods
+10-060800 Partial methods
+10-060900 Extension methods
+10-061000 Method body
+10-061100 Method overloading
+10-070000 Properties
+10-070100 Static and instance properties
+10-070200 Accessors
+10-070300 Automatically implemented properties
+10-070400 Accessibility
+10-070500 Virtual sealed override and abstract accessors
+10-080000 Events
+10-080100 Field-like events
+10-080200 Event accessors
+10-080300 Static and instance events
+10-080400 Virtual sealed override and abstract accessors
+10-090000 Indexers
+10-090100 Indexer overloading
+10-100000 Operators
+10-100100 Unary operators
+10-100200 Binary operators
+10-100300 Conversion operators
+10-110000 Instance constructors
+10-110100 Constructor initializers
+10-110200 Instance variable initializers
+10-110300 Constructor execution
+10-110400 Default constructors
+10-110500 Private constructors
+10-110600 Optional instance constructor parameters
+10-120000 Static constructors
+10-130000 Destructors
+10-140000 Iterators
+10-140100 Enumerator interfaces
+10-140200 Enumerable interfaces
+10-140300 Yield type
+10-140400 Enumerator objects
+10-140401 The MoveNext method
+10-140402 The Current property
+10-140403 The Dispose method
+10-140500 Enumerable objects
+10-140501 The GetEnumerator method
+10-140600 Implementation example
+11-000000 Structs
+11-010000 Struct declarations
+11-010100 Struct modifiers
+11-010200 Partial modifier
+11-010300 Struct interfaces
+11-010400 Struct body
+11-020000 Struct members
+11-030000 Class and struct differences
+11-030100 Value semantics
+11-030200 Inheritance
+11-030300 Assignment
+11-030400 Default values
+11-030500 Boxing and unboxing
+11-030600 Meaning of this
+11-030700 Field initializers
+11-030800 Constructors
+11-030900 Destructors
+11-031000 Static constructors
+11-040000 Struct examples
+11-040100 Database integer type
+11-040200 Database boolean type
+12-000000 Arrays
+12-010000 Array types
+12-010100 The SystemArray type
+12-010200 Arrays and the generic IList interface
+12-020000 Array creation
+12-030000 Array element access
+12-040000 Array members
+12-050000 Array covariance
+12-060000 Array initializers
+13-000000 Interfaces
+13-010000 Interface declarations
+13-010100 Interface modifiers
+13-010200 Partial modifier
+13-010300 Base interfaces
+13-010400 Interface body
+13-020000 Interface members
+13-020100 Interface methods
+13-020200 Interface properties
+13-020300 Interface events
+13-020400 Interface indexers
+13-020500 Interface member access
+13-030000 Fully qualified interface member names
+13-040000 Interface implementations
+13-040100 Explicit interface member implementations
+13-040200 Uniqueness of implemented interfaces
+13-040300 Implementation of generic methods
+13-040400 Interface mapping
+13-040500 Interface implementation inheritance
+13-040600 Interface re-implementation
+13-040700 Abstract classes and interfaces
+14-000000 Enums
+14-010000 Enum declarations
+14-020000 Enum modifiers
+14-030000 Enum members
+14-040000 The SystemEnum type
+14-050000 Enum values and operations
+15-000000 Delegates
+15-010000 Delegate declarations
+15-020000 Delegate compatibility
+15-030000 Delegate instantiation
+15-040000 Delegate invocation
+16-000000 Exceptions
+16-010000 Causes of exceptions
+16-020000 The SystemException class
+16-030000 How exceptions are handled
+16-040000 Common Exception Classes
+17-000000 Attributes
+17-010000 Attribute classes
+17-010100 Attribute usage
+17-010200 Positional and named parameters
+17-010300 Attribute parameter types
+17-020000 Attribute specification
+17-030000 Attribute instances
+17-030100 Compilation of an attribute
+17-030200 Run-time retrieval of an attribute instance
+17-040000 Reserved attributes
+17-040100 The AttributeUsage attribute
+17-040200 The Conditional attribute
+17-040201 Conditional methods
+17-040202 Conditional attribute classes
+17-040300 The Obsolete attribute
+17-050000 Attributes for Interoperation
+17-050100 Interoperation with COM and Win32 components
+17-050200 Interoperation with other NET languages
+17-050201 The IndexerName attribute
+18-000000 Unsafe code
+18-010000 Unsafe contexts
+18-020000 Pointer types
+18-030000 Fixed and moveable variables
+18-040000 Pointer conversions
+18-050000 Pointers in expressions
+18-050100 Pointer indirection
+18-050200 Pointer member access
+18-050300 Pointer element access
+18-050400 The address-of operator
+18-050500 Pointer increment and decrement
+18-050600 Pointer arithmetic
+18-050700 Pointer comparison
+18-050800 The sizeof operator
+18-060000 The fixed statement
+18-070000 Fixed size buffers
+18-070100 Fixed size buffer declarations
+18-070200 Fixed size buffers in expressions
+18-070300 Definite assignment checking
+18-080000 Stack allocation
+18-090000 Dynamic memory allocation

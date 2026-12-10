@@ -1,0 +1,14 @@
+﻿---
+url: "{0}"
+title: "{1}"
+subtitle: "{2}"
+date: "{3}"
+description: ""
+chapters:
+  - "{1}"
+categories:
+  - "Dot Net"
+tags:
+  - "reference"
+  - "value"
+---

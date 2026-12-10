@@ -23,6 +23,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CreateFiles", "CreateFiles"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreateFiles", "CreateFiles\CreateFiles.csproj", "{38565EDB-0E6F-4BA7-8BFD-1473462BE4DE}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrganiseBlogFiles", "OrganiseBlogFiles\OrganiseBlogFiles.csproj", "{9E1ADF49-4ABD-2019-2FF5-9039F46D3B48}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -53,6 +55,10 @@ Global
 		{38565EDB-0E6F-4BA7-8BFD-1473462BE4DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{38565EDB-0E6F-4BA7-8BFD-1473462BE4DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{38565EDB-0E6F-4BA7-8BFD-1473462BE4DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9E1ADF49-4ABD-2019-2FF5-9039F46D3B48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E1ADF49-4ABD-2019-2FF5-9039F46D3B48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E1ADF49-4ABD-2019-2FF5-9039F46D3B48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E1ADF49-4ABD-2019-2FF5-9039F46D3B48}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -64,6 +70,7 @@ Global
 		{1C099AE7-3165-411B-A688-EF159F6BD9A4} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{F1C1245E-A48C-47DB-A7E2-26DA90451430} = {8D7EF66F-80D5-41AA-95A6-11385CA7D0E1}
 		{38565EDB-0E6F-4BA7-8BFD-1473462BE4DE} = {A6E5074E-CE4E-48BC-B6B7-56BE80752098}
+		{9E1ADF49-4ABD-2019-2FF5-9039F46D3B48} = {A6E5074E-CE4E-48BC-B6B7-56BE80752098}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {35F16095-12A0-4A1A-8712-B64468349048}

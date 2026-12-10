@@ -1,0 +1,585 @@
+﻿01.00.00.00 Introduction	
+01.01.00.00 Hello world	
+01.02.00.00 Program structure	
+01.03.00.00 Types and variables	
+01.04.00.00 Expressions	
+01.05.00.00 Statements	
+01.06.00.00 Classes and objects	
+01.06.01.00 Members	
+01.06.02.00 Accessibility	
+01.06.03.00 Type parameters	
+01.06.04.00 Base classes	
+01.06.05.00 Fields	
+01.06.06.00 Methods	
+01.06.06.01 Parameters	
+01.06.06.02 Method body and local variables	
+01.06.06.03 Static and instance methods	
+01.06.06.04 Virtual override and abstract methods	
+01.06.06.05 Method overloading	
+01.06.07.00 Other function members	
+01.06.07.01 Constructors	
+01.06.07.02 Properties	
+01.06.07.03 Indexers	
+01.06.07.04 Events	
+01.06.07.05 Operators	
+01.06.07.06 Destructors	
+01.07.00.00 Structs	
+01.08.00.00 Arrays	
+01.09.00.00 Interfaces	
+01.10.00.00 Enums	
+01.11.00.00 Delegates	
+01.12.00.00 Attributes	
+02.00.00.00 Lexical structure	
+02.01.00.00 Programs	
+02.02.00.00 Grammars	
+02.02.01.00 Grammar notation	
+02.02.02.00 Lexical grammar	
+02.02.03.00 Syntactic grammar	
+02.03.00.00 Lexical analysis	
+02.03.01.00 Line terminators	
+02.03.02.00 Comments	
+02.03.03.00 White space	
+02.04.00.00 Tokens	
+02.04.01.00 Unicode character escape sequences	
+02.04.02.00 Identifiers	
+02.04.03.00 Keywords	
+02.04.04.00 Literals	
+02.04.04.01 Boolean literals	
+02.04.04.02 Integer literals	
+02.04.04.03 Real literals	
+02.04.04.04 Character literals	
+02.04.04.05 String literals	
+02.04.04.06 The null literal	
+02.04.05.00 Operators and punctuators	
+02.05.00.00 Pre-processing directives	
+02.05.01.00 Conditional compilation symbols	
+02.05.02.00 Pre-processing expressions	
+02.05.03.00 Declaration directives	
+02.05.04.00 Conditional compilation directives	
+02.05.05.00 Diagnostic directives	
+02.05.06.00 Region directives	
+02.05.07.00 Line directives	
+02.05.08.00 Pragma directives	
+02.05.08.01 Pragma warning	
+03.00.00.00 Basic concepts	
+03.01.00.00 Application Startup	
+03.02.00.00 Application termination	
+03.03.00.00 Declarations	
+03.04.00.00 Members	
+03.04.01.00 Namespace members	
+03.04.02.00 Struct members	
+03.04.03.00 Enumeration members	
+03.04.04.00 Class members	
+03.04.05.00 Interface members	
+03.04.06.00 Array members	
+03.04.07.00 Delegate members	
+03.05.00.00 Member access	
+03.05.01.00 Declared accessibility	
+03.05.02.00 Accessibility domains	
+03.05.03.00 Protected access for instance members	
+03.05.04.00 Accessibility constraints	
+03.06.00.00 Signatures and overloading	
+03.07.00.00 Scopes	
+03.07.01.00 Name hiding	
+03.07.01.01 Hiding through nesting	
+03.07.01.02 Hiding through inheritance	
+03.08.00.00 Namespace and type names	
+03.08.01.00 Fully qualified names	
+03.09.00.00 Automatic memory management	
+03.10.00.00 Execution order	
+04.00.00.00 Types	
+04.01.00.00 Value types	
+04.01.01.00 The System.ValueType type	
+04.01.02.00 Default constructors	
+04.01.03.00 Struct types	
+04.01.04.00 Simple types	
+04.01.05.00 Integral types	
+04.01.06.00 Floating point types	
+04.01.07.00 The decimal type	
+04.01.08.00 The bool type	
+04.01.09.00 Enumeration types	
+04.01.10.00 Nullable types	
+04.02.00.00 Reference types	
+04.02.01.00 Class types	
+04.02.02.00 The object type	
+04.02.03.00 The string type	
+04.02.04.00 Interface types	
+04.02.05.00 Array types	
+04.02.06.00 Delegate types	
+04.03.00.00 Boxing and unboxing	
+04.03.01.00 Boxing conversions	
+04.03.02.00 Unboxing conversions	
+04.04.00.00 Constructed types	
+04.04.01.00 Type arguments	
+04.04.02.00 Open and closed types	
+04.04.03.00 Bound and unbound types	
+04.04.04.00 Satisfying constraints	
+04.05.00.00 Type parameters	
+04.06.00.00 Expression tree types	
+05.00.00.00 Variables	
+05.01.00.00 Variable categories	
+05.01.01.00 Static variables	
+05.01.02.00 Instance variables	
+05.01.02.01 Instance variables in classes	
+05.01.02.02 Instance variables in structs	
+05.01.03.00 Array elements	
+05.01.04.00 Value parameters	
+05.01.05.00 Reference parameters	
+05.01.06.00 Output parameters	
+05.01.07.00 Local variables	
+05.02.00.00 Default values	
+05.03.00.00 Definite assignment	
+05.03.01.00 Initially assigned variables	
+05.03.02.00 Initially unassigned variables	
+05.03.03.00 Precise rules for determining definite assignment	
+05.03.03.01 General rules for statements	
+05.03.03.02 Block statements checked and unchecked statements	
+05.03.03.03 Expression statements	
+05.03.03.04 Declaration statements	
+05.03.03.05 If statements	
+05.03.03.06 Switch statements	
+05.03.03.07 While statements	
+05.03.03.08 Do statements	
+05.03.03.09 For statements	
+05.03.03.10 Break continue and goto statements	
+05.03.03.11 Throw statements	
+05.03.03.12 Return statements	
+05.03.03.13 Try-catch statements	
+05.03.03.14 Try-finally statements	
+05.03.03.15 Try-catch-finally statements	
+05.03.03.16 Foreach statements	
+05.03.03.17 Using statements	
+05.03.03.18 Lock statements	
+05.03.03.19 Yield statements	
+05.03.03.20 General rules for simple expressions	
+05.03.03.21 General rules for expressions with embedded expressions	
+05.03.03.22 Invocation expressions and object creation expressions	
+05.03.03.23 Simple assignment expressions	
+05.03.03.24 && expressions	
+05.03.03.25 || expressions	
+05.03.03.26 ! expressions	
+05.03.03.27 ?? expressions	
+05.03.03.28 ?: expressions	
+05.03.03.29 Anonymous functions	
+05.04.00.00 Variable references	
+05.05.00.00 Atomicity of variable references	
+06.00.00.00 Conversions	
+06.01.00.00 Implicit conversions	
+06.01.01.00 Identity conversion	
+06.01.02.00 Implicit numeric conversions	
+06.01.03.00 Implicit enumeration conversions	
+06.01.04.00 Implicit nullable conversions	
+06.01.05.00 Null literal conversions	
+06.01.06.00 Implicit reference conversions	
+06.01.07.00 Boxing conversions	
+06.01.08.00 Implicit constant expression conversions	
+06.01.09.00 Implicit conversions involving type parameters	
+06.01.10.00 User-defined implicit conversions	
+06.01.11.00 Anonymous function conversions and method group conversions	
+06.02.00.00 Explicit conversions	
+06.02.01.00 Explicit numeric conversions	
+06.02.02.00 Explicit enumeration conversions	
+06.02.03.00 Explicit nullable conversions	
+06.02.04.00 Explicit reference conversions	
+06.02.05.00 Unboxing conversions	
+06.02.06.00 Explicit conversions involving type parameters	
+06.02.07.00 User-defined explicit conversions	
+06.03.00.00 Standard conversions	
+06.03.01.00 Standard implicit conversions	
+06.03.02.00 Standard explicit conversions	
+06.04.00.00 User-defined conversions	
+06.04.01.00 Permitted user-defined conversions	
+06.04.02.00 Lifted conversion operators	
+06.04.03.00 Evaluation of user-defined conversions	
+06.04.04.00 User-defined implicit conversions	
+06.04.05.00 User-defined explicit conversions	
+06.05.00.00 Anonymous function conversions	
+06.05.01.00 Evaluation of anonymous function conversions to delegate types	
+06.05.02.00 Evaluation of anonymous function conversions to expression tree types	
+06.05.03.00 Implementation example	
+06.06.00.00 Method group conversions	
+07.00.00.00 Expressions	
+07.01.00.00 Expression classifications	
+07.01.01.00 Values of expressions	
+07.02.00.00 Operators	
+07.02.01.00 Operator precedence and associativity	
+07.02.02.00 Operator overloading	
+07.02.03.00 Unary operator overload resolution	
+07.02.04.00 Binary operator overload resolution	
+07.02.05.00 Candidate user-defined operators	
+07.02.06.00 Numeric promotions	
+07.02.06.01 Unary numeric promotions	
+07.02.06.02 Binary numeric promotions	
+07.02.07.00 Lifted operators	
+07.03.00.00 Member lookup	
+07.03.01.00 Base types	
+07.04.00.00 Function members	
+07.04.01.00 Argument lists	
+07.04.02.00 Type inference	
+07.04.02.01 The first phase	
+07.04.02.02 The second phase	
+07.04.02.03 Input types	
+07.04.02.04 Output types	
+07.04.02.05 Dependence	
+07.04.02.06 Output type inferences	
+07.04.02.07 Explicit parameter type inferences	
+07.04.02.08 Exact inferences	
+07.04.02.09 Lower-bound inferences	
+07.04.02.10 Fixing	
+07.04.02.11 Inferred return type	
+07.04.02.12 Type inference for conversion of method groups	
+07.04.02.13 Finding the best common type of a set of expressions	
+07.04.03.00 Overload resolution	
+07.04.03.01 Applicable function member	
+07.04.03.02 Better function member	
+07.04.03.03 Better conversion from expression	
+07.04.03.04 Better conversion from type	
+07.04.03.05 Overloading in generic classes	
+07.04.04.00 Function member invocation	
+07.04.04.01 Invocations on boxed instances	
+07.05.00.00 Primary expressions	
+07.05.01.00 Literals	
+07.05.02.00 Simple names	
+07.05.02.01 Invariant meaning in blocks	
+07.05.03.00 Parenthesized expressions	
+07.05.04.00 Member access	
+07.05.04.01 Identical simple names and type names	
+07.05.04.02 Grammar ambiguities	
+07.05.05.00 Invocation expressions	
+07.05.05.01 Method invocations	
+07.05.05.02 Extension method invocations	
+07.05.05.03 Delegate invocations	
+07.05.06.00 Element access	
+07.05.06.01 Array access	
+07.05.06.02 Indexer access	
+07.05.07.00 This access	
+07.05.08.00 Base access	
+07.05.09.00 Postfix increment and decrement operators	
+07.05.10.00 The new operator	
+07.05.10.01 Object creation expressions	
+07.05.10.02 Object initializers	
+07.05.10.03 Collection initializers	
+07.05.10.04 Array creation expressions	
+07.05.10.05 Delegate creation expressions	
+07.05.10.06 Anonymous object creation expressions	
+07.05.11.00 The typeof operator	
+07.05.12.00 The checked and unchecked operators	
+07.05.13.00 Default value expressions	
+07.05.14.00 Anonymous method expressions	
+07.06.00.00 Unary operators	
+07.06.01.00 Unary plus operator	
+07.06.02.00 Unary minus operator	
+07.06.03.00 Logical negation operator	
+07.06.04.00 Bitwise complement operator	
+07.06.05.00 Prefix increment and decrement operators	
+07.06.06.00 Cast expressions	
+07.07.00.00 Arithmetic operators	
+07.07.01.00 Multiplication operator	
+07.07.02.00 Division operator	
+07.07.03.00 Remainder operator	
+07.07.04.00 Addition operator	
+07.07.05.00 Subtraction operator	
+07.08.00.00 Shift operators	
+07.09.00.00 Relational and type-testing operators	
+07.09.01.00 Integer comparison operators	
+07.09.02.00 Floating-point comparison operators	
+07.09.03.00 Decimal comparison operators	
+07.09.04.00 Boolean equality operators	
+07.09.05.00 Enumeration comparison operators	
+07.09.06.00 Reference type equality operators	
+07.09.07.00 String equality operators	
+07.09.08.00 Delegate equality operators	
+07.09.09.00 Equality operators and null	
+07.09.10.00 The is operator	
+07.09.11.00 The as operator	
+07.10.00.00 Logical operators	
+07.10.01.00 Integer logical operators	
+07.10.02.00 Enumeration logical operators	
+07.10.03.00 Boolean logical operators	
+07.10.04.00 Nullable boolean logical operators	
+07.11.00.00 Conditional logical operators	
+07.11.01.00 Boolean conditional logical operators	
+07.11.02.00 User-defined conditional logical operators	
+07.12.00.00 The null coalescing operator	
+07.13.00.00 Conditional operator	
+07.14.00.00 Anonymous function expressions	
+07.14.01.00 Anonymous function signatures	
+07.14.02.00 Anonymous function bodies	
+07.14.03.00 Overload resolution	
+07.14.04.00 Outer variables	
+07.14.04.01 Captured outer variables	
+07.14.04.02 Instantiation of local variables	
+07.14.05.00 Evaluation of anonymous function expressions	
+07.15.00.00 Query expressions	
+07.15.01.00 Ambiguities in query expressions	
+07.15.02.00 Query expression translation	
+07.15.02.01 Select and groupby clauses with continuations	
+07.15.02.02 Explicit range variable types	
+07.15.02.03 Degenerate query expressions	
+07.15.02.04 From let where join and orderby clauses	
+07.15.02.05 Select clauses	
+07.15.02.06 Groupby clauses	
+07.15.02.07 Transparent identifiers	
+07.15.03.00 The query expression pattern	
+07.16.00.00 Assignment operators	
+07.16.01.00 Simple assignment	
+07.16.02.00 Compound assignment	
+07.16.03.00 Event assignment	
+07.17.00.00 Expression	
+07.18.00.00 Constant expressions	
+07.19.00.00 Boolean expressions	
+08.00.00.00 Statements	
+08.01.00.00 End points and reachability	
+08.02.00.00 Blocks	
+08.02.01.00 Statement lists	
+08.03.00.00 The empty statement	
+08.04.00.00 Labeled statements	
+08.05.00.00 Declaration statements	
+08.05.01.00 Local variable declarations	
+08.05.02.00 Local constant declarations	
+08.06.00.00 Expression statements	
+08.07.00.00 Selection statements	
+08.07.01.00 The if statement	
+08.07.02.00 The switch statement	
+08.08.00.00 Iteration statements	
+08.08.01.00 The while statement	
+08.08.02.00 The do statement	
+08.08.03.00 The for statement	
+08.08.04.00 The foreach statement	
+08.09.00.00 Jump statements	
+08.09.01.00 The break statement	
+08.09.02.00 The continue statement	
+08.09.03.00 The goto statement	
+08.09.04.00 The return statement	
+08.09.05.00 The throw statement	
+08.10.00.00 The try statement	
+08.11.00.00 The checked and unchecked statements	
+08.12.00.00 The lock statement	
+08.13.00.00 The using statement	
+08.14.00.00 The yield statement	
+09.00.00.00 Namespaces	
+09.01.00.00 Compilation units	
+09.02.00.00 Namespace declarations	
+09.03.00.00 Extern aliases	
+09.04.00.00 Using directives	
+09.04.01.00 Using alias directives	
+09.04.02.00 Using namespace directives	
+09.05.00.00 Namespace members	
+09.06.00.00 Type declarations	
+09.07.00.00 Namespace alias qualifiers	
+09.07.01.00 Uniqueness of aliases	
+10.00.00.00 Class.es	
+10.01.00.00 Class declarations	
+10.01.01.00 Class modifiers	
+10.01.01.01 Abstract classes	
+10.01.01.02 Sealed classes	
+10.01.01.03 Static classes	
+10.01.02.00 Partial modifier	
+10.01.03.00 Type parameters	
+10.01.04.00 Class base specification	
+10.01.04.01 Base classes	
+10.01.04.02 Interface implementations	
+10.01.05.00 Type parameter constraints	
+10.01.06.00 Class body	
+10.02.00.00 Partial types	
+10.02.01.00 Attributes	
+10.02.02.00 Modifiers	
+10.02.03.00 Type parameters and constraints	
+10.02.04.00 Base class	
+10.02.05.00 Base interfaces	
+10.02.06.00 Members	
+10.02.07.00 Partial methods	
+10.02.08.00 Name binding	
+10.03.00.00 Class members	
+10.03.01.00 The instance type	
+10.03.02.00 Members of constructed types	
+10.03.03.00 Inheritance	
+10.03.04.00 The new modifier	
+10.03.05.00 Access modifiers	
+10.03.06.00 Constituent types	
+10.03.07.00 Static and instance members	
+10.03.08.00 Nested types	
+10.03.08.01 Fully qualified name	
+10.03.08.02 Declared accessibility	
+10.03.08.03 Hiding	
+10.03.08.04 this access	
+10.03.08.05 Access to private and protected members of the containing type	
+10.03.08.06 Nested types in generic classes	
+10.03.09.00 Reserved member names	
+10.03.09.01 Member names reserved for properties	
+10.03.09.02 Member names reserved for events	
+10.03.09.03 Member names reserved for indexers	
+10.03.09.04 Member names reserved for destructors	
+10.04.00.00 Constants	
+10.05.00.00 Fields	
+10.05.01.00 Static and instance fields	
+10.05.02.00 Readonly fields	
+10.05.02.01 Using static readonly fields for constants	
+10.05.02.02 Versioning of constants and static readonly fields	
+10.05.03.00 Volatile fields	
+10.05.04.00 Field initialization	
+10.05.05.00 Variable initializers	
+10.05.05.01 Static field initialization	
+10.05.05.02 Instance field initialization	
+10.06.00.00 Methods	
+10.06.01.00 Method parameters	
+10.06.01.01 Value parameters	
+10.06.01.02 Reference parameters	
+10.06.01.03 Output parameters	
+10.06.01.04 Parameter arrays	
+10.06.02.00 Static and instance methods	
+10.06.03.00 Virtual methods	
+10.06.04.00 Override methods	
+10.06.05.00 Sealed methods	
+10.06.06.00 Abstract methods	
+10.06.07.00 External methods	
+10.06.08.00 Partial methods	
+10.06.09.00 Extension methods	
+10.06.10.00 Method body	
+10.06.11.00 Method overloading	
+10.07.00.00 Properties	
+10.07.01.00 Static and instance properties	
+10.07.02.00 Accessors	
+10.07.03.00 Automatically implemented properties	
+10.07.04.00 Accessibility	
+10.07.05.00 Virtual sealed override and abstract accessors	
+10.08.00.00 Events	
+10.08.01.00 Field-like events	
+10.08.02.00 Event accessors	
+10.08.03.00 Static and instance events	
+10.08.04.00 Virtual sealed override and abstract accessors	
+10.09.00.00 Indexers	
+10.09.01.00 Indexer overloading	
+10.10.00.00 Operators	
+10.10.01.00 Unary operators	
+10.10.02.00 Binary operators	
+10.10.03.00 Conversion operators	
+10.11.00.00 Instance constructors	
+10.11.01.00 Constructor initializers	
+10.11.02.00 Instance variable initializers	
+10.11.03.00 Constructor execution	
+10.11.04.00 Default constructors	
+10.11.05.00 Private constructors	
+10.11.06.00 Optional instance constructor parameters	
+10.12.00.00 Static constructors	
+10.13.00.00 Destructors	
+10.14.00.00 Iterators	
+10.14.01.00 Enumerator interfaces	
+10.14.02.00 Enumerable interfaces	
+10.14.03.00 Yield type	
+10.14.04.00 Enumerator objects	
+10.14.04.01 The MoveNext method	
+10.14.04.02 The Current property	
+10.14.04.03 The Dispose method	
+10.14.05.00 Enumerable objects	
+10.14.05.01 The GetEnumerator method	
+10.14.06.00 Implementation example	
+11.00.00.00 Structs	
+11.01.00.00 Struct declarations	
+11.01.01.00 Struct modifiers	
+11.01.02.00 Partial modifier	
+11.01.03.00 Struct interfaces	
+11.01.04.00 Struct body	
+11.02.00.00 Struct members	
+11.03.00.00 Class and struct differences	
+11.03.01.00 Value semantics	
+11.03.02.00 Inheritance	
+11.03.03.00 Assignment	
+11.03.04.00 Default values	
+11.03.05.00 Boxing and unboxing	
+11.03.06.00 Meaning of this	
+11.03.07.00 Field initializers	
+11.03.08.00 Constructors	
+11.03.09.00 Destructors	
+11.03.10.00 Static constructors	
+11.04.00.00 Struct examples	
+11.04.01.00 Database integer type	
+11.04.02.00 Database boolean type	
+12.00.00.00 Arrays	
+12.01.00.00 Array types	
+12.01.01.00 The System.Array type	
+12.01.02.00 Arrays and the generic IList interface	
+12.02.00.00 Array creation	
+12.03.00.00 Array element access	
+12.04.00.00 Array members	
+12.05.00.00 Array covariance	
+12.06.00.00 Array initializers	
+13.00.00.00 Interfaces	
+13.01.00.00 Interface declarations	
+13.01.01.00 Interface modifiers	
+13.01.02.00 Partial modifier	
+13.01.03.00 Base interfaces	
+13.01.04.00 Interface body	
+13.02.00.00 Interface members	
+13.02.01.00 Interface methods	
+13.02.02.00 Interface properties	
+13.02.03.00 Interface events	
+13.02.04.00 Interface indexers	
+13.02.05.00 Interface member access	
+13.03.00.00 Fully qualified interface member names	
+13.04.00.00 Interface implementations	
+13.04.01.00 Explicit interface member implementations	
+13.04.02.00 Uniqueness of implemented interfaces	
+13.04.03.00 Implementation of generic methods	
+13.04.04.00 Interface mapping	
+13.04.05.00 Interface implementation inheritance	
+13.04.06.00 Interface re-implementation	
+13.04.07.00 Abstract classes and interfaces	
+14.00.00.00 Enums	
+14.01.00.00 Enum declarations	
+14.02.00.00 Enum modifiers	
+14.03.00.00 Enum members	
+14.04.00.00 The System.Enum type	
+14.05.00.00 Enum values and operations	
+15.00.00.00 Delegates	
+15.01.00.00 Delegate declarations	
+15.02.00.00 Delegate compatibility	
+15.03.00.00 Delegate instantiation	
+15.04.00.00 Delegate invocation	
+16.00.00.00 Exceptions	
+16.01.00.00 Causes of exceptions	
+16.02.00.00 The System.Exception class	
+16.03.00.00 How exceptions are handled	
+16.04.00.00 Common Exception Classes	
+17.00.00.00 Attributes	
+17.01.00.00 Attribute classes	
+17.01.01.00 Attribute usage	
+17.01.02.00 Positional and named parameters	
+17.01.03.00 Attribute parameter types	
+17.02.00.00 Attribute specification	
+17.03.00.00 Attribute instances	
+17.03.01.00 Compilation of an attribute	
+17.03.02.00 Run-time retrieval of an attribute instance	
+17.04.00.00 Reserved attributes	
+17.04.01.00 The AttributeUsage attribute	
+17.04.02.00 The Conditional attribute	
+17.04.02.01 Conditional methods	
+17.04.02.02 Conditional attribute classes	
+17.04.03.00 The Obsolete attribute	
+17.05.00.00 Attributes for Interoperation	
+17.05.01.00 Interoperation with COM and Win32 components	
+17.05.02.00 Interoperation with other .NET languages	
+17.05.02.01 The IndexerName attribute	
+18.00.00.00 Unsafe code	
+18.01.00.00 Unsafe contexts	
+18.02.00.00 Pointer types	
+18.03.00.00 Fixed and moveable variables	
+18.04.00.00 Pointer conversions	
+18.05.00.00 Pointers in expressions	
+18.05.01.00 Pointer indirection	
+18.05.02.00 Pointer member access	
+18.05.03.00 Pointer element access	
+18.05.04.00 The address-of operator	
+18.05.05.00 Pointer increment and decrement	
+18.05.06.00 Pointer arithmetic	
+18.05.07.00 Pointer comparison	
+18.05.08.00 The sizeof operator	
+18.06.00.00 The fixed statement	
+18.07.00.00 Fixed size buffers	
+18.07.01.00 Fixed size buffer declarations	
+18.07.02.00 Fixed size buffers in expressions	
+18.07.03.00 Definite assignment checking	
+18.08.00.00 Stack allocation	
+18.09.00.00 Dynamic memory allocation	
+
+
