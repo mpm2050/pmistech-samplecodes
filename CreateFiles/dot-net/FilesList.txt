@@ -432,55 +432,55 @@ dotnet-p20-431	 Error Handling 	 User-Defined Exceptions
 dotnet-p20-432	 Error Handling 	 The finally Block
 dotnet-p20-433	 Error Handling 	 Exercise
 dotnet-p20-434	 Error Handling 	 
-dotnet-p21-435	 Graphics 
-dotnet-p21-436	 Graphics File Handling
-dotnet-p21-437	 Graphics and Printing 2005 
-dotnet-p21-438	 Graphics Handling Graphics
-dotnet-p21-439	 Graphics 2D Vector Graphics
-dotnet-p21-440	 Graphics Imaging
-dotnet-p21-441	 Graphics Typography
-dotnet-p21-442	 Graphics Graphics Class
-dotnet-p21-443	 Graphics Drawing 2D Figures with Graphics Methods
-dotnet-p21-444	 Graphics Filling in 2D Figures with Graphics Methods
-dotnet-p21-445	 Graphics Pen Class
-dotnet-p21-446	 Graphics Specifying Drawing Colors
-dotnet-p21-447	 Graphics Drawing Figures with Pen
-dotnet-p21-448	 Graphics Brush Class
-dotnet-p21-449	 Graphics Filling Figures with Brushes
-dotnet-p21-450	 Graphics Using the Pens and Brushes Classes
-dotnet-p21-451	 Graphics Handling Images
-dotnet-p21-452	 Graphics Handling Files
-dotnet-p21-453	 Graphics Using the FileStream Class
-dotnet-p21-454	 Graphics FileMode Enumeration
-dotnet-p21-455	 Graphics FileAccess Enumeration
-dotnet-p21-456	 Graphics FileShare Enumeration
-dotnet-p21-457	 Graphics StreamWriter Class
-dotnet-p21-458	 Graphics Writing Text with StreamWriter
-dotnet-p21-459	 Graphics StreamReader Class
-dotnet-p21-460	 Graphics Reading Text with StreamReader
-dotnet-p21-461	 Graphics BinaryWriter Class
-dotnet-p21-462	 Graphics Writing Binary Data with BinaryWriter
-dotnet-p21-463	 Graphics BinaryReader Class
-dotnet-p21-464	 Graphics Reading Binary Data with BinaryReader
-dotnet-p21-465	 Graphics Reading XML Data with XmlTextReader Class
-dotnet-p21-466	 Graphics Putting XmlTextReader to Work
-dotnet-p21-467	 Graphics Writing XML Data using XMLTextWriter Class
-dotnet-p21-468	 Graphics Putting XmlTextWriter to Work
-dotnet-p21-469	 Graphics File Class
-dotnet-p21-470	 Graphics Directory Class
-dotnet-p21-471	 Graphics Putting File and Directory Classes to Work
-dotnet-p21-472	 Graphics Printing a Document
-dotnet-p21-473	 Graphics PrintDocument and PrinterSettings Classes
-dotnet-p21-474	 Graphics PrintDialog Class
-dotnet-p21-475	 Graphics Print Dialogs
-dotnet-p21-476	 Graphics PrintPreviewDialog Class
-dotnet-p21-477	 Graphics Print Preview Dialogs
-dotnet-p21-478	 Graphics PrintPreviewControl Class
-dotnet-p21-479	 Graphics Creating Custom Print Previews
-dotnet-p21-480	 Graphics Creating Print Preview Dialogs
-dotnet-p21-481	 Graphics PageSetupDialog Class
-dotnet-p21-482	 Graphics Creating Page Setup Dialogs
-dotnet-p21-483	 Graphics Exercise
+dotnet-p21-435	 Graphics 	 
+dotnet-p21-436	 Graphics 	 File Handling
+dotnet-p21-437	 Graphics 	 and Printing 2005 
+dotnet-p21-438	 Graphics 	 Handling Graphics
+dotnet-p21-439	 Graphics 	 2D Vector Graphics
+dotnet-p21-440	 Graphics 	 Imaging
+dotnet-p21-441	 Graphics 	 Typography
+dotnet-p21-442	 Graphics 	 Graphics Class
+dotnet-p21-443	 Graphics 	 Drawing 2D Figures with Graphics Methods
+dotnet-p21-444	 Graphics 	 Filling in 2D Figures with Graphics Methods
+dotnet-p21-445	 Graphics 	 Pen Class
+dotnet-p21-446	 Graphics 	 Specifying Drawing Colors
+dotnet-p21-447	 Graphics 	 Drawing Figures with Pen
+dotnet-p21-448	 Graphics 	 Brush Class
+dotnet-p21-449	 Graphics 	 Filling Figures with Brushes
+dotnet-p21-450	 Graphics 	 Using the Pens and Brushes Classes
+dotnet-p21-451	 Graphics 	 Handling Images
+dotnet-p21-452	 Graphics 	 Handling Files
+dotnet-p21-453	 Graphics 	 Using the FileStream Class
+dotnet-p21-454	 Graphics 	 FileMode Enumeration
+dotnet-p21-455	 Graphics 	 FileAccess Enumeration
+dotnet-p21-456	 Graphics 	 FileShare Enumeration
+dotnet-p21-457	 Graphics 	 StreamWriter Class
+dotnet-p21-458	 Graphics 	 Writing Text with StreamWriter
+dotnet-p21-459	 Graphics 	 StreamReader Class
+dotnet-p21-460	 Graphics 	 Reading Text with StreamReader
+dotnet-p21-461	 Graphics 	 BinaryWriter Class
+dotnet-p21-462	 Graphics 	 Writing Binary Data with BinaryWriter
+dotnet-p21-463	 Graphics 	 BinaryReader Class
+dotnet-p21-464	 Graphics 	 Reading Binary Data with BinaryReader
+dotnet-p21-465	 Graphics 	 Reading XML Data with XmlTextReader Class
+dotnet-p21-466	 Graphics 	 Putting XmlTextReader to Work
+dotnet-p21-467	 Graphics 	 Writing XML Data using XMLTextWriter Class
+dotnet-p21-468	 Graphics 	 Putting XmlTextWriter to Work
+dotnet-p21-469	 Graphics 	 File Class
+dotnet-p21-470	 Graphics 	 Directory Class
+dotnet-p21-471	 Graphics 	 Putting File and Directory Classes to Work
+dotnet-p21-472	 Graphics 	 Printing a Document
+dotnet-p21-473	 Graphics 	 PrintDocument and PrinterSettings Classes
+dotnet-p21-474	 Graphics 	 PrintDialog Class
+dotnet-p21-475	 Graphics 	 Print Dialogs
+dotnet-p21-476	 Graphics 	 PrintPreviewDialog Class
+dotnet-p21-477	 Graphics 	 Print Preview Dialogs
+dotnet-p21-478	 Graphics 	 PrintPreviewControl Class
+dotnet-p21-479	 Graphics 	 Creating Custom Print Previews
+dotnet-p21-480	 Graphics 	 Creating Print Preview Dialogs
+dotnet-p21-481	 Graphics 	 PageSetupDialog Class
+dotnet-p21-482	 Graphics 	 Creating Page Setup Dialogs
+dotnet-p21-483	 Graphics 	 Exercise
 dotnet-p21-484	 Graphics 
 dotnet-p22-485	 Remoting 2005 	 
 dotnet-p22-486	 Remoting 2005 	 AppDomains and Remoting
@@ -888,17 +888,17 @@ dotnet-p33-887	 Master Pages and Themes in ASPDOTNET 2 0 	 Creating Themes for W
 dotnet-p33-888	 Master Pages and Themes in ASPDOTNET 2 0 	 Applying Themes Dynamically at Runtime
 dotnet-p33-889	 Master Pages and Themes in ASPDOTNET 2 0 	 Exercise
 dotnet-p33-890	 Master Pages and Themes in ASPDOTNET 2 0 	 
-dotnet-p34-891	 Provider Model 
-dotnet-p34-892	 Provider Model Profiles
-dotnet-p34-893	 Provider Model and Memberships 
-dotnet-p34-894	 Provider Model Membership Provider
-dotnet-p34-895	 Provider Model Role Provider
-dotnet-p34-896	 Provider Model Profile Provider
-dotnet-p34-897	 Provider Model Authentication and Authorization - Windows Authentication
-dotnet-p34-898	 Provider Model Forms Authentication
-dotnet-p34-899	 Provider Model User and Role Authorization
-dotnet-p34-900	 Provider Model Exercise
-dotnet-p34-901	 Provider Model 
+dotnet-p34-891	 Provider Model 	  
+dotnet-p34-892	 Provider Model 	 Profiles
+dotnet-p34-893	 Provider Model 	 and Memberships 
+dotnet-p34-894	 Provider Model 	 Membership Provider
+dotnet-p34-895	 Provider Model 	 Role Provider
+dotnet-p34-896	 Provider Model 	 Profile Provider
+dotnet-p34-897	 Provider Model 	 Authentication and Authorization - Windows Authentication
+dotnet-p34-898	 Provider Model 	 Forms Authentication
+dotnet-p34-899	 Provider Model 	 User and Role Authorization
+dotnet-p34-900	 Provider Model 	 Exercise
+dotnet-p34-901	 Provider Model 	 
 dotnet-p35-902	 Developing Multilingual Applications 	 
 dotnet-p35-903	 Developing Multilingual Applications 	 Globalization and Localization
 dotnet-p35-904	 Developing Multilingual Applications 	 Culture
