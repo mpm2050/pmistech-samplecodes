@@ -29,7 +29,8 @@ namespace CreateFiles
                 string[] matchValue = line.Split("\t");
 
                 string url = matchValue[0].Trim();
-                string title = "Dot Net " + matchValue[1].Trim();
+                //string title = "Dot Net " + matchValue[1].Trim();
+                string title = matchValue[1].Trim();
                 string subtitle = string.Empty;
 
                 if (matchValue.Length > 2)

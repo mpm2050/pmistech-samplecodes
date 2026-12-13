@@ -1,0 +1,112 @@
+﻿rabbitmq-p01-000	Getting Started 
+rabbitmq-p01-002	Getting Started	Message brokers and message queue 
+rabbitmq-p01-003	Getting Started	Message brokers 
+rabbitmq-p01-004	Getting Started	Message Queues 
+rabbitmq-p01-005	Getting Started	An introduction to the advanced message queue protocol 
+rabbitmq-p01-006	Getting Started	An overview of RabbitMQ 
+rabbitmq-p01-007	Getting Started	Installation of RabbitMQ 
+rabbitmq-p01-008	Getting Started	Windows 
+rabbitmq-p01-009	Getting Started	Mac OS X 
+rabbitmq-p01-010	Getting Started	Ubuntu 
+rabbitmq-p01-011	Getting Started	Fedora 
+rabbitmq-p01-012	Getting Started	Amazon elastic compute cloud (EC2) 
+rabbitmq-p01-013	Getting Started	Starting RabbitMQ 
+rabbitmq-p01-014	Getting Started	Starting RabbitMQ on Windows 
+rabbitmq-p01-015	Getting Started	Other OSes (Linux Mac OS X) 
+rabbitmq-p01-016	Getting Started	Summary 
+rabbitmq-p02-000	Configuring RabbitMQ 
+rabbitmq-p02-018	Configuring RabbitMQ	Overall configuration of RabbitMQ 
+rabbitmq-p02-019	Configuring RabbitMQ	The RabbitMQ environment variables 
+rabbitmq-p02-020	Configuring RabbitMQ	Common environment variables 
+rabbitmq-p02-021	Configuring RabbitMQ	Unix-specific default location 
+rabbitmq-p02-022	Configuring RabbitMQ	Windows-specific default location 
+rabbitmq-p02-023	Configuring RabbitMQ	The configuration file 
+rabbitmq-p02-024	Configuring RabbitMQ	Runtime parameters 
+rabbitmq-p02-025	Configuring RabbitMQ	Parameter management 
+rabbitmq-p02-026	Configuring RabbitMQ	Policy management 32	
+rabbitmq-p02-027	Configuring RabbitMQ	Memory management 
+rabbitmq-p02-028	Configuring RabbitMQ	Summary 
+rabbitmq-p03-000	Architecture and Messaging 
+rabbitmq-p03-030	Architecture and Messaging	Messaging and its use cases 
+rabbitmq-p03-031	Architecture and Messaging	Coupling of the software systems 
+rabbitmq-p03-032	Architecture and Messaging	Heterogeneous integration 
+rabbitmq-p03-033	Architecture and Messaging	Addressing scalability 
+rabbitmq-p03-034	Architecture and Messaging	Enterprise messaging 
+rabbitmq-p03-035	Architecture and Messaging	Messaging-related software architectures 
+rabbitmq-p03-036	Architecture and Messaging	Message oriented middleware – Architecture 
+rabbitmq-p03-037	Architecture and Messaging	Event-driven architecture 
+rabbitmq-p03-038	Architecture and Messaging	Messaging concepts 
+rabbitmq-p03-039	Architecture and Messaging	Message producers 
+rabbitmq-p03-040	Architecture and Messaging	Message brokers 
+rabbitmq-p03-041	Architecture and Messaging	Message consumers 
+rabbitmq-p03-042	Architecture and Messaging	Messages 
+rabbitmq-p03-043	Architecture and Messaging	Advanced Message Queuing Protocol (AMQP) 
+rabbitmq-p03-044	Architecture and Messaging	AMQ elements 
+rabbitmq-p03-045	Architecture and Messaging	Message flow 
+rabbitmq-p03-046	Architecture and Messaging	Exchanges in AMQ 
+rabbitmq-p03-047	Architecture and Messaging	Message queues 
+rabbitmq-p03-048	Architecture and Messaging	Bindings 
+rabbitmq-p03-049	Architecture and Messaging	Functional specifications of AMQP 
+rabbitmq-p03-050	Architecture and Messaging	AMQP messages 
+rabbitmq-p03-051	Architecture and Messaging	Virtual hosts 
+rabbitmq-p03-052	Architecture and Messaging	Exchange types 
+rabbitmq-p03-053	Architecture and Messaging	Summary 
+rabbitmq-p04-000	Clustering and High Availability 
+rabbitmq-p04-055	Clustering and High Availability	High reliability in RabbitMQ 
+rabbitmq-p04-056	Clustering and High Availability	Federation in RabbitMQ 
+rabbitmq-p04-057	Clustering and High Availability	Clustering in RabbitMQ 
+rabbitmq-p04-058	Clustering and High Availability	Creating clusters 
+rabbitmq-p04-059	Clustering and High Availability	Checking the cluster status 
+rabbitmq-p04-060	Clustering and High Availability	Changing the cluster node types 
+rabbitmq-p04-061	Clustering and High Availability	Updating cluster nodes 
+rabbitmq-p04-062	Clustering and High Availability	Clustering the settings of RabbitMQ 
+rabbitmq-p04-063	Clustering and High Availability	Load balancing for high availability of queues 
+rabbitmq-p04-064	Clustering and High Availability	Summary 
+rabbitmq-p05-000	Plugins and Plugin Development 
+rabbitmq-p05-066	Plugins and Plugin Development	Plugin management and default plugins 
+rabbitmq-p05-067	Plugins and Plugin Development	Enabling and disabling plugins 
+rabbitmq-p05-068	Plugins and Plugin Development	Installing plugin from third-party sources 
+rabbitmq-p05-069	Plugins and Plugin Development	Default plugin list 
+rabbitmq-p05-070	Plugins and Plugin Development	Plugin configuration 
+rabbitmq-p05-071	Plugins and Plugin Development	Custom plugin development 
+rabbitmq-p05-072	Plugins and Plugin Development	Basics of Erlang 
+rabbitmq-p05-073	Plugins and Plugin Development	Variables and expressions 
+rabbitmq-p05-074	Plugins and Plugin Development	Tuples and lists 
+rabbitmq-p05-075	Plugins and Plugin Development	Functions and modules 
+rabbitmq-p05-076	Plugins and Plugin Development	Conditionals 
+rabbitmq-p05-077	Plugins and Plugin Development	Looping in Erlang 
+rabbitmq-p05-078	Plugins and Plugin Development	Concurrent programming 
+rabbitmq-p05-079	Plugins and Plugin Development	Simple RabbitMQ metronome plugin 
+rabbitmq-p05-080	Plugins and Plugin Development	Summary 
+rabbitmq-p06-000	Managing Your RabbitMQ Server 
+rabbitmq-p06-082	Managing Your RabbitMQ Server	Management via a command line 
+rabbitmq-p06-083	Managing Your RabbitMQ Server	Cluster commands 
+rabbitmq-p06-084	Managing Your RabbitMQ Server	User commands 
+rabbitmq-p06-085	Managing Your RabbitMQ Server	Virtual host and permission commands 
+rabbitmq-p06-086	Managing Your RabbitMQ Server	Miscellaneous commands 
+rabbitmq-p06-087	Managing Your RabbitMQ Server	Management via a web plugin 
+rabbitmq-p06-088	Managing Your RabbitMQ Server	Management via a REST API 
+rabbitmq-p06-089	Managing Your RabbitMQ Server	Summary 
+rabbitmq-p07-000	Monitoring 
+rabbitmq-p07-091	Monitoring	RabbitMQ command-line tools 
+rabbitmq-p07-092	Monitoring	Web plugins 
+rabbitmq-p07-093	Monitoring	Nagios 
+rabbitmq-p07-094	Monitoring	Munin 
+rabbitmq-p07-095	Monitoring	Zabbix 
+rabbitmq-p07-096	Monitoring	Summary 
+rabbitmq-p08-000	Security in RabbitMQ 
+rabbitmq-p08-098	Security in RabbitMQ	An brief introduction to security in RabbitMQ 
+rabbitmq-p08-099	Security in RabbitMQ	Vulnerabilities 
+rabbitmq-p08-100	Security in RabbitMQ	Information leakage 
+rabbitmq-p08-101	Security in RabbitMQ	Session management 
+rabbitmq-p08-102	Security in RabbitMQ	Authentication and authorization 
+rabbitmq-p08-103	Security in RabbitMQ	Solutions to the vulnerabilities 
+rabbitmq-p08-104	Security in RabbitMQ	Fixing information leakage 
+rabbitmq-p08-105	Security in RabbitMQ	Session management 
+rabbitmq-p08-106	Security in RabbitMQ	Authentication and authorization 
+rabbitmq-p08-107	Security in RabbitMQ	Applying access control 
+rabbitmq-p08-108	Security in RabbitMQ	Providing SASL authentication 
+rabbitmq-p08-109	Security in RabbitMQ	SSL support in RabbitMQ 
+rabbitmq-p08-110	Security in RabbitMQ	Keys certificates and CA certificates 
+rabbitmq-p08-111	Security in RabbitMQ	Enabling SSL support 
+rabbitmq-p08-112	Security in RabbitMQ	Summary

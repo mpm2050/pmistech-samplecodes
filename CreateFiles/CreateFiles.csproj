@@ -17,6 +17,15 @@
     <None Update="csharp-spec-p1\FilesList.txt">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
+    <None Update="rabbitmq\AllInOne.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="rabbitmq\FileContent.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="rabbitmq\FilesList.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
     <None Update="dot-net\FileContent.txt">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
