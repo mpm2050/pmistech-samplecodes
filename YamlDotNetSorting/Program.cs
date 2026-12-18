@@ -1,6 +1,7 @@
 ﻿
 using YamlDotNet.Serialization;
 using YamlDotNet.Serialization.NamingConventions;
+using YamlDotNetSorting.Models;
 
 namespace YamlDotNetSorting
 {
@@ -16,6 +17,8 @@ namespace YamlDotNetSorting
                 Console.WriteLine($"Processed: {FilePath}");
             }
         }
+
+        static DateTime postDate = new DateTime(2006, 10, 01);
 
         private static void sortedYAML3(string fileFullPath)
         {
@@ -44,13 +47,17 @@ namespace YamlDotNetSorting
             //var data = deserializer.Deserialize<Dictionary<string, object?>>(yamlContent)
             //    ?? new Dictionary<string, object?>();
 
-            var data = deserializer.Deserialize<YAMLModel>(yamlContent)
-              ?? new YAMLModel();
+            IYAMLModelBase data = deserializer.Deserialize<YAMLModelPMisTech>(yamlContent)
+              ?? new YAMLModelPMisTech();
 
             if (data.Description == null || data.Description.Length == 0)
             {
                 data.Description = $"இங்கு நாம் {data.Subtitle} பற்றி அறிவோம்";
             }
+
+            data.Date = postDate.ToString("yyyy-MM-dd HH:mm:ss");//2026-12-12 00:59:08
+
+            postDate = postDate.AddHours(87);
 
             if (data.Tags == null || data.Tags.Count == 0)
             {
@@ -190,7 +197,7 @@ namespace YamlDotNetSorting
 
             // Define custom order
             string[] fieldOrder = {
-   "url"
+"url"
 ,"title"
 ,"subtitle"
 ,"chapters"
