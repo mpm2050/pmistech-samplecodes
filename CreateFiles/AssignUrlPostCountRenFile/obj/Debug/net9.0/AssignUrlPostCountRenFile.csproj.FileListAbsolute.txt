@@ -1,0 +1,16 @@
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\bin\Debug\net9.0\AssignUrlPostCountRenFile.exe
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\bin\Debug\net9.0\AssignUrlPostCountRenFile.deps.json
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\bin\Debug\net9.0\AssignUrlPostCountRenFile.runtimeconfig.json
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\bin\Debug\net9.0\AssignUrlPostCountRenFile.dll
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\bin\Debug\net9.0\AssignUrlPostCountRenFile.pdb
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\AssignUrlPostCountRenFile.GeneratedMSBuildEditorConfig.editorconfig
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\AssignUrlPostCountRenFile.AssemblyInfoInputs.cache
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\AssignUrlPostCountRenFile.AssemblyInfo.cs
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\AssignUrlPostCountRenFile.csproj.CoreCompileInputs.cache
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\AssignUrlPostCountRenFile.sourcelink.json
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\AssignUrlPostCountRenFile.dll
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\refint\AssignUrlPostCountRenFile.dll
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\AssignUrlPostCountRenFile.pdb
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\AssignUrlPostCountRenFile.genruntimeconfig.cache
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\obj\Debug\net9.0\ref\AssignUrlPostCountRenFile.dll
+D:\MPM-2026\blogs\pmistech\samplecodes\CreateFiles\AssignUrlPostCountRenFile\bin\Debug\net9.0\uncat-p01\uncat-p01.txt

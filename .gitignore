@@ -340,3 +340,7 @@ ASALocalRun/
 
 # Blazor WebAssembly
 service-worker-assets.js
+/CreateFiles/CreateFiles.csproj
+/CreateFiles/AssignUrlPostCountRenFile/AssignUrlPostCountRenFile.csproj
+/OrganiseBlogFiles/OrganiseBlogFiles.csproj
+/YamlDotNetSorting/YamlDotNetSorting.csproj
