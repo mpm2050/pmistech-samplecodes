@@ -16,5 +16,6 @@ namespace YamlDotNetSorting.Models
         List<string> Tags { get; set; }
         string Title { get; set; }
         string Url { get; set; }
+        bool draft { get; set; }
     }
 }

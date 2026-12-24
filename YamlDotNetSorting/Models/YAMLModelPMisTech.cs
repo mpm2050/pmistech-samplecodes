@@ -27,6 +27,6 @@ namespace YamlDotNetSorting.Models
         [YamlMember(Alias = "lastmod", Order = 10)] public string Lastmod { get {  return this.Date; } set { this.Date = value; } }
         [YamlMember(Alias = "bannerinline", Order = 11)] public string bannerinline { get; set; } = string.Empty;
         [YamlMember(Alias = "fmContentType", Order = 12)] public string fmContentType { get; set; } = "ThingBig_Content_TypeV2";
-
+        [YamlMember(Alias = "draft", Order = 13)] public bool draft { get; set; } = true;
     }
 }

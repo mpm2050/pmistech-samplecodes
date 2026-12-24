@@ -7,20 +7,33 @@ namespace YamlDotNetSorting
 {
     internal class Program
     {
-        static void LoopAllFiles(string folderFullPath)
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+
+            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts\Uncategory\uncat-p01");
+            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts\jallikattu-pathakaigal");
+            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts\tamilarin_elutchi_2016\tamil_elutchi-part1-ஜல்லிக்கட்டு");
+            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts\beckoning_the_devil");
+            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts");
+            //LoopAllFiles<YAMLModelPMisTech>(@"D:\MPM-2026\blogs\pmistech\content\posts");
+            LoopAllFiles<YAMLModelPMsBlog>(@"D:\MPM-2026\blogs\PMmeBlog\content\posts");
+        }
+        static void LoopAllFiles<T>(string folderFullPath) where T : IYAMLModelBase, new()
         {
             foreach (var FilePath in Directory.GetFiles(folderFullPath,
                 "*.md",
                 SearchOption.AllDirectories))
             {
-                sortedYAML3(FilePath);
+                sortedYAML3<T>(FilePath);
+                //sortedYAML3<YAMLModelPMsBlog>(FilePath);
                 Console.WriteLine($"Processed: {FilePath}");
             }
         }
 
         static DateTime postDate = new DateTime(2006, 10, 01);
 
-        private static void sortedYAML3(string fileFullPath)
+        private static void sortedYAML3<T>(string fileFullPath) where T : IYAMLModelBase, new()
         {
             // Extract YAML front matter and Markdown body
             var content = File.ReadAllText(fileFullPath);
@@ -47,8 +60,10 @@ namespace YamlDotNetSorting
             //var data = deserializer.Deserialize<Dictionary<string, object?>>(yamlContent)
             //    ?? new Dictionary<string, object?>();
 
-            IYAMLModelBase data = deserializer.Deserialize<YAMLModelPMisTech>(yamlContent)
-              ?? new YAMLModelPMisTech();
+            //IYAMLModelBase data = deserializer.Deserialize<YAMLModelPMisTech>(yamlContent)
+            //  ?? new YAMLModelPMisTech();
+            IYAMLModelBase data = deserializer.Deserialize<T>(yamlContent)
+              ?? new T();
 
             if (data.Description == null || data.Description.Length == 0)
             {
@@ -64,6 +79,10 @@ namespace YamlDotNetSorting
                 data.Tags = new List<string>();
                 data.Tags.Add("NoTags");
             }
+            //if (data.draft == null)// || data.draft.Length == 0)
+            //{
+            //    data.Subtitle = data.Title;
+            //}
 
             if (data.Subtitle == null || data.Subtitle.Length == 0)
             {
@@ -115,116 +134,116 @@ namespace YamlDotNetSorting
             Console.WriteLine(newYaml);
         }
 
-        private static void sortedYAML2(string fileFullPath)
-        {
-            var markdownContent = File.ReadAllText(fileFullPath);
-            var yamlContent = ExtractYaml(markdownContent);
+//        private static void sortedYAML2(string fileFullPath)
+//        {
+//            var markdownContent = File.ReadAllText(fileFullPath);
+//            var yamlContent = ExtractYaml(markdownContent);
 
-            var deserializer = new DeserializerBuilder().Build();
-            var data = deserializer.Deserialize<Dictionary<string, object?>>(yamlContent)
-                ?? new Dictionary<string, object?>();
+//            var deserializer = new DeserializerBuilder().Build();
+//            var data = deserializer.Deserialize<Dictionary<string, object?>>(yamlContent)
+//                ?? new Dictionary<string, object?>();
 
-            var defaultYamlParams = new Dictionary<string, object?>
-            {
-                ["url"] = string.Empty,
-                ["title"] = string.Empty,
-                ["subtitle"] = string.Empty,
-                ["chapters"] = new List<string>(),
-                ["description"] = string.Empty,
-                ["categories"] = new List<string>(),
-                ["tags"] = new List<string>(),
-                ["date"] = null,
-                ["bannerinline"] = false,
-                ["fmContentType"] = string.Empty
-            };
+//            var defaultYamlParams = new Dictionary<string, object?>
+//            {
+//                ["url"] = string.Empty,
+//                ["title"] = string.Empty,
+//                ["subtitle"] = string.Empty,
+//                ["chapters"] = new List<string>(),
+//                ["description"] = string.Empty,
+//                ["categories"] = new List<string>(),
+//                ["tags"] = new List<string>(),
+//                ["date"] = null,
+//                ["bannerinline"] = false,
+//                ["fmContentType"] = string.Empty
+//            };
 
-            foreach (var defaultParam in defaultYamlParams)
-            {
-                data.TryAdd(defaultParam.Key, defaultParam.Value);
-            }
+//            foreach (var defaultParam in defaultYamlParams)
+//            {
+//                data.TryAdd(defaultParam.Key, defaultParam.Value);
+//            }
 
-            string[] fieldOrder =
-            [
-                "url",
-        "title",
-        "subtitle",
-        "chapters",
-        "description",
-        "categories",
-        "tags",
-        "date",
-        "bannerinline",
-        "fmContentType"
-            ];
+//            string[] fieldOrder =
+//            [
+//                "url",
+//        "title",
+//        "subtitle",
+//        "chapters",
+//        "description",
+//        "categories",
+//        "tags",
+//        "date",
+//        "bannerinline",
+//        "fmContentType"
+//            ];
 
-            var sortedData = data
-                .OrderBy(item =>
-                {
-                    var index = Array.IndexOf(fieldOrder, item.Key);
-                    return index < 0 ? int.MaxValue : index;
-                })
-                .ToDictionary(item => item.Key, item => item.Value);
+//            var sortedData = data
+//                .OrderBy(item =>
+//                {
+//                    var index = Array.IndexOf(fieldOrder, item.Key);
+//                    return index < 0 ? int.MaxValue : index;
+//                })
+//                .ToDictionary(item => item.Key, item => item.Value);
 
-            var serializer = new SerializerBuilder().Build();
-            var result = serializer.Serialize(sortedData);
+//            var serializer = new SerializerBuilder().Build();
+//            var result = serializer.Serialize(sortedData);
 
-            Console.WriteLine(result);
-        }
-        static void sortedYAML(string fileFullPath)
-        {
-
-
-
-            //            string yaml = @"
-            //chapters:
-            //  - Uncategory
-            //date: 2011-05-28 04:29:52
-            //description:
-            //categories:
-            //  - கட்டுரைகள்
-            //title: Dot NET
-            //subtitle: Introduction
-            //";
-            var yammdContentl = File.ReadAllText(fileFullPath);
-            var yamlContent = ExtractYaml(yammdContentl);
+//            Console.WriteLine(result);
+//        }
+//        static void sortedYAML(string fileFullPath)
+//        {
 
 
 
-            // Deserialize
-            var deserializer = new DeserializerBuilder().Build();
+//            //            string yaml = @"
+//            //chapters:
+//            //  - Uncategory
+//            //date: 2011-05-28 04:29:52
+//            //description:
+//            //categories:
+//            //  - கட்டுரைகள்
+//            //title: Dot NET
+//            //subtitle: Introduction
+//            //";
+//            var yammdContentl = File.ReadAllText(fileFullPath);
+//            var yamlContent = ExtractYaml(yammdContentl);
 
-            var data = deserializer.Deserialize<Dictionary<string, object>>(yamlContent);
 
-            // Define custom order
-            string[] fieldOrder = {
-"url"
-,"title"
-,"subtitle"
-,"chapters"
-,"description"
-,"categories"
-,"tags"
-,"date"
-,"bannerinline"
-,"fmContentType"
-};
 
-            // Sort fields
-            var sortedData = data
-                .OrderBy(x =>
-                {
-                    int index = Array.IndexOf(fieldOrder, x.Key);
-                    return index < 0 ? int.MaxValue : index;
-                })
-                .ToDictionary(x => x.Key, x => x.Value);
+//            // Deserialize
+//            var deserializer = new DeserializerBuilder().Build();
 
-            // Serialize
-            var serializer = new SerializerBuilder().Build();
+//            var data = deserializer.Deserialize<Dictionary<string, object>>(yamlContent);
 
-            string result = serializer.Serialize(sortedData);
+//            // Define custom order
+//            string[] fieldOrder = {
+//"url"
+//,"title"
+//,"subtitle"
+//,"chapters"
+//,"description"
+//,"categories"
+//,"tags"
+//,"date"
+//,"bannerinline"
+//,"fmContentType"
+//};
 
-            Console.WriteLine(result);
-        }
+//            // Sort fields
+//            var sortedData = data
+//                .OrderBy(x =>
+//                {
+//                    int index = Array.IndexOf(fieldOrder, x.Key);
+//                    return index < 0 ? int.MaxValue : index;
+//                })
+//                .ToDictionary(x => x.Key, x => x.Value);
+
+//            // Serialize
+//            var serializer = new SerializerBuilder().Build();
+
+//            string result = serializer.Serialize(sortedData);
+
+//            Console.WriteLine(result);
+//        }
 
         private static string ExtractYaml(string markdownContent)
         {
@@ -257,16 +276,6 @@ namespace YamlDotNetSorting
                 "The YAML front matter does not have a closing delimiter.");
         }
 
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello, World!");
-
-            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts\Uncategory\uncat-p01");
-            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts\jallikattu-pathakaigal");
-            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts\tamilarin_elutchi_2016\tamil_elutchi-part1-ஜல்லிக்கட்டு");
-            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts\beckoning_the_devil");
-            //LoopAllFiles(@"D:\MPM-2026\blogs\PMmeBlog\content\posts");
-            LoopAllFiles(@"D:\MPM-2026\blogs\pmistech\content\posts");
-        }
+      
     }
 }
