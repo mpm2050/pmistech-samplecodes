@@ -39,6 +39,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "oops-p1-0013", "DotNetCShar
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "oops-p1-0013-v2", "DotNetCSharp\oops-p1-0013-v2\oops-p1-0013-v2.csproj", "{81D95B2A-ACE3-4F72-975B-E2186E13FE82}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dotnet-p16-355-v4", "DotNetCSharp\dotnet-p16-355-v4\dotnet-p16-355-v4.csproj", "{0E5BA09F-1896-B4FE-8D58-6BF2CBEFDA67}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dotnet-p16-355-v5", "DotNetCSharp\dotnet-p16-355-v5\dotnet-p16-355-v5.csproj", "{21C171FE-80F0-4E7A-9C02-9DC9265CB0D4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -97,6 +101,14 @@ Global
 		{81D95B2A-ACE3-4F72-975B-E2186E13FE82}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{81D95B2A-ACE3-4F72-975B-E2186E13FE82}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{81D95B2A-ACE3-4F72-975B-E2186E13FE82}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E5BA09F-1896-B4FE-8D58-6BF2CBEFDA67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E5BA09F-1896-B4FE-8D58-6BF2CBEFDA67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E5BA09F-1896-B4FE-8D58-6BF2CBEFDA67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E5BA09F-1896-B4FE-8D58-6BF2CBEFDA67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21C171FE-80F0-4E7A-9C02-9DC9265CB0D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21C171FE-80F0-4E7A-9C02-9DC9265CB0D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21C171FE-80F0-4E7A-9C02-9DC9265CB0D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21C171FE-80F0-4E7A-9C02-9DC9265CB0D4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
