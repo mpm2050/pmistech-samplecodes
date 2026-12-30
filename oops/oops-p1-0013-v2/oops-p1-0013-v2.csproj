@@ -8,8 +8,4 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\oops-p1-0013\oops-p1-0013.csproj" />
-  </ItemGroup>
-
 </Project>
