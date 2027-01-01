@@ -10,7 +10,7 @@ namespace oops_p1_0013_v2
 
 
             Example_Assembly1 objExample_Assembly1 = new Example_Assembly1();
-            objExample_Assembly1.publicVar = 
+            //objExample_Assembly1.publicVar = 
 
         }
     }

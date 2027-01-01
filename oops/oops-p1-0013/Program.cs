@@ -8,7 +8,7 @@
             Example_Assembly1 objExample = new Example_Assembly1();
             //objExample.privateVar = 10;//Outside of own class Not accessible
             objExample.publicVar = 20;
-            objExample.protectedVar = 30;//Outside of own class Not accessible; Within ame class + derived classes accessible
+            //objExample.protectedVar = 30;//Outside of own class Not accessible; Within ame class + derived classes accessible
             objExample.InternalVar = string.Empty;
             objExample.ProtectedInternalVar = string.Empty;
 
